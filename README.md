@@ -13,7 +13,7 @@
 
 - Studying: [**Information Systems**](https://sisfo.upnjatim.ac.id/) at UPN "Veteran" Jawa Timur.
 
-- Building: Web apps (Next.js,&hairsp;TypeScript,&hairsp;Laravel,&hairsp;JavaScript,&hairsp;PHP,&hairsp;HTML/CSS).
+- Building: Web apps with Next.js, TypeScript, Laravel, JavaScript, PHP, and HTML/CSS.
 
 - Tools: Figma, Git, GitHub, Vercel, VS Code.
 
